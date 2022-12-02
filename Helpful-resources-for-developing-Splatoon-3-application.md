@@ -25,9 +25,10 @@ https://github.com/samuelthomas2774/nxapi/discussions/11
 
 ## Projects related to Splatoon 3
 
+* https://leanny.github.io
 * https://github.com/frozenpandaman/s3s
-* https://github.com/misenhower/splatoon3.ink
 * https://github.com/samuelthomas2774/nxapi
+* https://github.com/misenhower/splatoon3.ink
 
 ## Need some help?
 
